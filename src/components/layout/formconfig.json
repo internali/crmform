@@ -1,0 +1,217 @@
+{
+  "sections": [
+    {
+      "section_id": 1,
+      "title": "Personal Details",
+      "is_enabled": false,
+      "comment_text": "",
+      "fields": [
+        { "field_id": 1,  "name": "First Name",                   "is_enabled": false, "is_required": true  },
+        { "field_id": 2,  "name": "Middle Name",                  "is_enabled": false, "is_required": false },
+        { "field_id": 3,  "name": "Last Name",                    "is_enabled": false, "is_required": true  },
+        { "field_id": 4,  "name": "Email",                        "is_enabled": false, "is_required": true  },
+        { "field_id": 5,  "name": "Alternate Email",              "is_enabled": false, "is_required": false },
+        { "field_id": 6,  "name": "Mobile No",                    "is_enabled": false, "is_required": true  },
+        { "field_id": 7,  "name": "Alternate Mobile No",          "is_enabled": false, "is_required": false },
+        { "field_id": 8,  "name": "Date of Birth",                "is_enabled": false, "is_required": true  },
+        { "field_id": 9,  "name": "Admission Year",               "is_enabled": false, "is_required": false },
+        { "field_id": 10, "name": "Gender",                       "is_enabled": false, "is_required": false },
+        { "field_id": 11, "name": "Nationality",                  "is_enabled": false, "is_required": false },
+        { "field_id": 12, "name": "Caste",                        "is_enabled": false, "is_required": false },
+        { "field_id": 13, "name": "Blood Group",                  "is_enabled": false, "is_required": false },
+        { "field_id": 14, "name": "Language Spoken",               "is_enabled": false, "is_required": false },
+        { "field_id": 15, "name": "Any Health Issues?",            "is_enabled": false, "is_required": false },
+        { "field_id": 16, "name": "Are you Specially Abled?",      "is_enabled": false, "is_required": false },
+        { "field_id": 17, "name": "Have you Lived Outside India?", "is_enabled": false, "is_required": false },
+        { "field_id": 18, "name": "State Domicile",                "is_enabled": false, "is_required": false }
+      ]
+    },
+    {
+      "section_id": 2,
+      "title": "Parent Details",
+      "is_enabled": false,
+      "comment_text": "",
+      "fields": [
+        { "field_id": 19, "name": "Father Name",                   "is_enabled": false, "is_required": true  },
+        { "field_id": 20, "name": "Father Mobile",                 "is_enabled": false, "is_required": false },
+        { "field_id": 21, "name": "Father Email",                  "is_enabled": false, "is_required": false },
+        { "field_id": 22, "name": "Father Occupation",             "is_enabled": false, "is_required": false },
+        { "field_id": 23, "name": "Father Organisation Details",   "is_enabled": false, "is_required": false },
+        { "field_id": 24, "name": "Father Designation",            "is_enabled": false, "is_required": false },
+        { "field_id": 25, "name": "Father Highest Education",      "is_enabled": false, "is_required": false },
+        { "field_id": 26, "name": "Mother Name",                   "is_enabled": false, "is_required": true  },
+        { "field_id": 27, "name": "Mother Mobile",                 "is_enabled": false, "is_required": false },
+        { "field_id": 28, "name": "Mother Email",                  "is_enabled": false, "is_required": false },
+        { "field_id": 29, "name": "Mother Occupation",             "is_enabled": false, "is_required": false },
+        { "field_id": 30, "name": "Mother Organisation Details",   "is_enabled": false, "is_required": false },
+        { "field_id": 31, "name": "Mother Designation",            "is_enabled": false, "is_required": false },
+        { "field_id": 32, "name": "Mother Highest Education",      "is_enabled": false, "is_required": false },
+        { "field_id": 33, "name": "Family Annual Income",          "is_enabled": false, "is_required": false },
+        { "field_id": 34, "name": "Guardian Name",                 "is_enabled": false, "is_required": false },
+        { "field_id": 35, "name": "Guardian Relationship",         "is_enabled": false, "is_required": false },
+        { "field_id": 36, "name": "Guardian Mobile",               "is_enabled": false, "is_required": false },
+        { "field_id": 37, "name": "Guardian Email",                "is_enabled": false, "is_required": false },
+        { "field_id": 38, "name": "Guardian Occupation",           "is_enabled": false, "is_required": false },
+        { "field_id": 39, "name": "Guardian Designation",          "is_enabled": false, "is_required": false },
+        { "field_id": 40, "name": "Guardian Organisation Details", "is_enabled": false, "is_required": false }
+      ]
+    },
+    {
+      "section_id": 3,
+      "title": "Current Address",
+      "is_enabled": false,
+      "comment_text": "",
+      "fields": [
+        { "field_id": 41, "name": "Address Line 1",                 "is_enabled": false, "is_required": true  },
+        { "field_id": 42, "name": "Address Line 2",                 "is_enabled": false, "is_required": false },
+        { "field_id": 43, "name": "City",                           "is_enabled": false, "is_required": true  },
+        { "field_id": 44, "name": "State",                          "is_enabled": false, "is_required": true  },
+        { "field_id": 45, "name": "Country",                        "is_enabled": false, "is_required": true  },
+        { "field_id": 46, "name": "Pincode",                        "is_enabled": false, "is_required": true  },
+        { "field_id": 47, "name": "Same Address for Communication", "is_enabled": false, "is_required": false }
+      ]
+    },
+    {
+      "section_id": 4,
+      "title": "10th or Equivalent details",
+      "is_enabled": false,
+      "comment_text": "",
+      "fields": [
+        { "field_id": 48, "name": "School Name",         "is_enabled": false, "is_required": true  },
+        { "field_id": 49, "name": "Board Name",          "is_enabled": false, "is_required": true  },
+        { "field_id": 50, "name": "Marking Scheme",      "is_enabled": false, "is_required": false },
+        { "field_id": 51, "name": "Maximum Marks",       "is_enabled": false, "is_required": false },
+        { "field_id": 52, "name": "Obtained Marks",      "is_enabled": false, "is_required": false },
+        { "field_id": 53, "name": "Year of Passing",     "is_enabled": false, "is_required": true  },
+        { "field_id": 54, "name": "Registration Number", "is_enabled": false, "is_required": false }
+      ]
+    },
+    {
+      "section_id": 5,
+      "title": "12th details",
+      "is_enabled": false,
+      "comment_text": "",
+      "fields": [
+        { "field_id": 55, "name": "School Name",         "is_enabled": false, "is_required": true  },
+        { "field_id": 56, "name": "Board Name",          "is_enabled": false, "is_required": true  },
+        { "field_id": 57, "name": "Stream",              "is_enabled": false, "is_required": false },
+        { "field_id": 58, "name": "Marking Scheme",      "is_enabled": false, "is_required": false },
+        { "field_id": 59, "name": "Maximum Marks",       "is_enabled": false, "is_required": false },
+        { "field_id": 60, "name": "Obtained Marks",      "is_enabled": false, "is_required": false },
+        { "field_id": 61, "name": "Year of Passing",     "is_enabled": false, "is_required": true  },
+        { "field_id": 62, "name": "Registration Number", "is_enabled": false, "is_required": false }
+      ]
+    },
+    {
+      "section_id": 6,
+      "title": "Diploma details",
+      "is_enabled": false,
+      "comment_text": "",
+      "fields": [
+        { "field_id": 63, "name": "College Name",    "is_enabled": false, "is_required": false },
+        { "field_id": 64, "name": "Stream",          "is_enabled": false, "is_required": false },
+        { "field_id": 65, "name": "Marking Scheme",  "is_enabled": false, "is_required": false },
+        { "field_id": 66, "name": "Maximum Marks",   "is_enabled": false, "is_required": false },
+        { "field_id": 67, "name": "Obtained Marks",  "is_enabled": false, "is_required": false },
+        { "field_id": 68, "name": "Year of Passing", "is_enabled": false, "is_required": false },
+        { "field_id": 69, "name": "Completed 12th?", "is_enabled": false, "is_required": false }
+      ]
+    },
+    {
+      "section_id": 7,
+      "title": "Under Graduation Details",
+      "is_enabled": false,
+      "comment_text": "",
+      "fields": [
+        { "field_id": 70, "name": "Result Mode",           "is_enabled": false, "is_required": false },
+        { "field_id": 71, "name": "University",            "is_enabled": false, "is_required": false },
+        { "field_id": 72, "name": "College Name",          "is_enabled": false, "is_required": true  },
+        { "field_id": 73, "name": "Degree",                "is_enabled": false, "is_required": true  },
+        { "field_id": 74, "name": "Marking Scheme",        "is_enabled": false, "is_required": false },
+        { "field_id": 75, "name": "Year of Passing",       "is_enabled": false, "is_required": true  },
+        { "field_id": 76, "name": "Total Marks",           "is_enabled": false, "is_required": false },
+        { "field_id": 77, "name": "Maximum Marks",         "is_enabled": false, "is_required": false },
+        { "field_id": 78, "name": "Aggregate Percentage",  "is_enabled": false, "is_required": false },
+        { "field_id": 79, "name": "Enable Semester Table", "is_enabled": false, "is_required": false }
+      ]
+    },
+    {
+      "section_id": 8,
+      "title": "Post Graduation details",
+      "is_enabled": false,
+      "comment_text": "",
+      "fields": [
+        { "field_id": 80, "name": "Result Mode",           "is_enabled": false, "is_required": false },
+        { "field_id": 81, "name": "University",            "is_enabled": false, "is_required": false },
+        { "field_id": 82, "name": "College Name",          "is_enabled": false, "is_required": true  },
+        { "field_id": 83, "name": "Degree",                "is_enabled": false, "is_required": true  },
+        { "field_id": 84, "name": "Marking Scheme",        "is_enabled": false, "is_required": false },
+        { "field_id": 85, "name": "Year of Passing",       "is_enabled": false, "is_required": true  },
+        { "field_id": 86, "name": "Total Marks",           "is_enabled": false, "is_required": false },
+        { "field_id": 87, "name": "Maximum Marks",         "is_enabled": false, "is_required": false },
+        { "field_id": 88, "name": "Aggregate Percentage",  "is_enabled": false, "is_required": false },
+        { "field_id": 89, "name": "Enable Semester Table", "is_enabled": false, "is_required": false }
+      ]
+    },
+    {
+      "section_id": 9,
+      "title": "Entrance Exam details",
+      "is_enabled": false,
+      "comment_text": "",
+      "fields": [
+        { "field_id": 90, "name": "Exam Name",             "is_enabled": false, "is_required": true  },
+        { "field_id": 91, "name": "Roll Number",           "is_enabled": false, "is_required": false },
+        { "field_id": 92, "name": "Year of Appearing",     "is_enabled": false, "is_required": false },
+        { "field_id": 93, "name": "Rank",                  "is_enabled": false, "is_required": false },
+        { "field_id": 94, "name": "Total Marks",           "is_enabled": false, "is_required": false },
+        { "field_id": 95, "name": "Maximum Marks",         "is_enabled": false, "is_required": false },
+        { "field_id": 96, "name": "Aggregate Percentage",  "is_enabled": false, "is_required": false }
+      ]
+    },
+    {
+      "section_id": 10,
+      "title": "Work Experience",
+      "is_enabled": false,
+      "comment_text": "",
+      "fields": [
+        { "field_id": 97,  "name": "Organisation Name",       "is_enabled": false, "is_required": true  },
+        { "field_id": 98,  "name": "Position",                "is_enabled": false, "is_required": true  },
+        { "field_id": 99,  "name": "From Date",               "is_enabled": false, "is_required": false },
+        { "field_id": 100, "name": "To Date",                 "is_enabled": false, "is_required": false },
+        { "field_id": 101, "name": "Is Current Organisation?","is_enabled": false, "is_required": false }
+      ]
+    },
+    {
+      "section_id": 11,
+      "title": "Extra Curricular Activity",
+      "is_enabled": false,
+      "comment_text": "",
+      "fields": [
+        { "field_id": 102, "name": "Activity Name",            "is_enabled": false, "is_required": false },
+        { "field_id": 103, "name": "Description",              "is_enabled": false, "is_required": false },
+        { "field_id": 104, "name": "Period of Participation",  "is_enabled": false, "is_required": false },
+        { "field_id": 105, "name": "Level of Participation",   "is_enabled": false, "is_required": false }
+      ]
+    },
+    {
+      "section_id": 12,
+      "title": "Upload Documents",
+      "is_enabled": false,
+      "comment_text": "",
+      "fields": [
+        { "field_id": 106, "name": "Recent Photo",                  "is_enabled": false, "is_required": false },
+        { "field_id": 107, "name": "Signature",                     "is_enabled": false, "is_required": false },
+        { "field_id": 108, "name": "Aadhar Card",                   "is_enabled": false, "is_required": false },
+        { "field_id": 109, "name": "Driving License",               "is_enabled": false, "is_required": false },
+        { "field_id": 110, "name": "Voter ID",                      "is_enabled": false, "is_required": false },
+        { "field_id": 111, "name": "UG Marksheets",                 "is_enabled": false, "is_required": false },
+        { "field_id": 112, "name": "PG Marksheets",                 "is_enabled": false, "is_required": false },
+        { "field_id": 113, "name": "Entrance Admit Card",           "is_enabled": false, "is_required": false },
+        { "field_id": 114, "name": "Experience Letter",             "is_enabled": false, "is_required": false },
+        { "field_id": 115, "name": "Offer Letter",                  "is_enabled": false, "is_required": false },
+        { "field_id": 116, "name": "Resume",                        "is_enabled": false, "is_required": false },
+        { "field_id": 117, "name": "Extra Curricular Certificate",  "is_enabled": false, "is_required": false }
+      ]
+    }
+  ]
+}
